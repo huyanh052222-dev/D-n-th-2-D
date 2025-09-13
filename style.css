@@ -1,0 +1,13 @@
+.Box1.h1{
+    background-color: aquamarine;
+    display: block;
+}
+
+.Box2{
+    background-color: bisque;
+    display: block;
+}
+
+.Box2 .h1{
+    color: red;
+}
